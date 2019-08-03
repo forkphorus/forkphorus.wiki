@@ -18,27 +18,17 @@ All embedded players have the `forkphorus-embed` class, so you can style them li
 
 ```css
 .forkphorus-embed {
-  border: 10px solid red;
+  margin: 20px;
+  /* TODO: styling border: might be problematic, maybe use outline: instead */
 }
 ```
 
 ## postMessage API
 
-TODO, see https://forkphorus.github.io/embedexample.html source for now. Changes expected soon.
-
-## Self hosting forkphorus
+You can control and monitor the player using the postMessage API.
 
 TODO
 
-<!--
-## Content-Security-Policy
+## Content-Security-Policy considerations
 
-If your site uses a Content-Security-Policy (CSP), you may have to make some adjustments to allow forkphorus to run.
-
- * `connect-src` must include `assets.scratch.mit.edu projects.scratch.mit.edu` (to access the scratch API)
- * `font-src` should include `forkphorus.github.io` (to allow fonts to load)
- * `frame-src` must include `forkphorus.github.io` (to allow loading the embedded `<iframe>`)
- * `img-src` must include `data:` (to allow loading images)
- * `script-src` must include `forkphorus.github.io 'unsafe-eval'` (to allow loading forkphorus, and compiling Scratch projects)
- * `style-src` must include `forkphorus.github.io` (to allow forkphorus to load its required CSS)
--->
+Just don't; it pretty much required unsafe-inline, `unsafe-eval`, `default-src '*'`, ... You can try but you might not be getting much out of it anymore.

@@ -31,4 +31,4 @@ TODO
 
 ## Content-Security-Policy considerations
 
-Just don't; it pretty much required unsafe-inline, `unsafe-eval`, `default-src '*'`, ... You can try but you might not be getting much out of it anymore.
+Forkphorus pretty much requires `unsafe-inline`, `unsafe-eval`, `data:`, maybe `blob:`, and loads images, sounds, fonts, and other types of data from many different domains. It's best to just give up a CSP.

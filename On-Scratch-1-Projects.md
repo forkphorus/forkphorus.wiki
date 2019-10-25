@@ -1,8 +1,6 @@
-Scratch 1 projects are not supported.
+Scratch 1 projects are not supported. However, there is a simple workaround:
 
 ## Workaround
-
-As a workaround, you can remix the project in Scratch 3 and load this remix instead of the original.
 
 ![](https://user-images.githubusercontent.com/17209175/66259473-099e3b00-e777-11e9-89b5-894cfad201b6.png)
 

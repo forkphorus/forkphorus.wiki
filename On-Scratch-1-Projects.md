@@ -8,6 +8,6 @@ Load the project on the Scratch website, hit the remix button, and use the ID/UR
 
 ## Why is this necessary?
 
-Scratch internally stores projects that were made with Scratch 1 as Scratch 1 (.sb) projects. The Scratch 1 file format is very different from Scratch 2 and Scratch 3. It simply is not worth the time or effort to support as relatively few projects would be affected by this. Remixing a project automatically converts it to Scratch 3, which forkphorus *does* support.
+Scratch stores old projects that were made with Scratch 1 as `.sb` files. This file format is very different from the `.sb2` and `.sb3` formats currently used and is not worth the time or effort to support. Remixing a project automatically converts it to a `.sb3`, which forkphorus *does* support.
 
 It's possible that forkphorus could use the same converter that Scratch 3 uses internally, but this is not likely to happen in the near future.

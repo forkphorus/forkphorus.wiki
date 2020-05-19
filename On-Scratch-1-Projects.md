@@ -4,6 +4,8 @@ Scratch 1 projects are not supported. However, there is a simple workaround:
 
 Load the project on the Scratch website, hit the remix button, and use the ID/URL of the remix instead of the original. You don't need to share your remix for it to load in forkphorus.
 
+You can also download the project to your computer, and select that file in forkphorus.
+
 ### Why is this necessary?
 
 Scratch stores old projects that were made with Scratch 1 as `.sb` files. This file format is very different from the `.sb2` and `.sb3` formats currently used and is not worth the time or effort to support. Remixing a project automatically converts it to a `.sb3`, which forkphorus *does* support.

@@ -8,6 +8,6 @@ You can also download the project to your computer, and select that file in fork
 
 ### Why is this necessary?
 
-Scratch stores old projects that were made with Scratch 1 as `.sb` files. This file format is very different from the `.sb2` and `.sb3` formats currently used and is not worth the time or effort to support. Remixing a project automatically converts it to a `.sb3`, which forkphorus *does* support.
+Scratch stores old projects that were made with Scratch 1 as `.sb` files. This file format is very different from the `.sb2` and `.sb3` formats currently used and is not worth the time or effort to support. Loading a project in Scratch 3 automatically converts it to a `.sb3`, which forkphorus *does* support.
 
 It's possible that forkphorus could use the same converter that Scratch 3 uses internally, but this is not likely to happen in the near future.

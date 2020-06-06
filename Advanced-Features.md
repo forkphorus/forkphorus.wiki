@@ -2,12 +2,15 @@
 
 # WebGL Renderer
 
-Enables a new renderer that fixes many performance issues when there are many sprites or clones to render.
+Enables a new renderer that uses your GPU to greatly accelerate rendering and enable graphic effects such as pixel, mosaic, fisheye, color, that were not possible or worked poorly with the old renderer.
 
-Known to break:
+Known to break lots of things:
 
- - "touching color" and "color touching color" blocks
- - some pen projects
+ - many pen projects
+ - most of the "touching" blocks
+ - SVG scaling
+ - for some reason 1 column of pixels of a texture can wrap around to the other side
+ - lots of various issues
 
 # Cloud Variables
 

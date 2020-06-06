@@ -11,6 +11,9 @@ Known to break lots of things:
  - SVG scaling
  - for some reason 1 column of pixels of a texture can wrap around to the other side
  - lots of various issues
+ - might work poorly on mobile devices
+ - might not properly scale on "Retina" or "High DPI" screens
+ - fullscreen might not work
 
 # Cloud Variables
 

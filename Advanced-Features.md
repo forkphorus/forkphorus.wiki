@@ -1,6 +1,6 @@
-**WIP - RELEVANT INTERFACE NOT WRITTEN YET**
-
 # WebGL Renderer
+
+https://forkphorus.github.io/?webgl
 
 Enables a new renderer that uses your GPU to greatly accelerate rendering and enable graphic effects such as pixel, mosaic, fisheye, color, that were not possible or worked poorly with the old renderer.
 
@@ -18,8 +18,14 @@ Known to break lots of things:
 
 # Cloud Variables
 
-Enables support for Cloud Variables. Cloud variables will be synced to other users loading the same project and also have this feature enabled.
+https://forkphorus.github.io/?cloud=ws
 
-Note that all "Rooms" created by this are short lived and removed shortly after all users disconnect (less than a minute).
+Enables support for Cloud Variables. Cloud variables will be synced to other users that are playing the same project and also have this feature enabled.
 
-Additionally, the server powering this will likely be restarted many times as this feature is worked on. Your browser might not reconnect properly.
+Note that all "Rooms" created by this are short lived and all variables are removed very shortly (as low as 30 seconds) after being empty.
+
+The server has the following restrictions:
+
+ - you **can** have multiple connections from the same computer
+ - variable changes can be synced up to 15 times per second
+ - variables can be set to values up to 1024 characters long (numbers only)

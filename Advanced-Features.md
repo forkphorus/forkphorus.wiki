@@ -9,8 +9,12 @@ Note that all "Rooms" created by this are short lived and all variables are remo
 The server has the following restrictions:
 
  - you **can** have multiple connections from the same computer
- - variable changes can be synced up to 15 times per second
+ - variable changes can be sent to the server up to 15 times per second
  - variables can be set to values up to 1024 characters long (numbers only)
+
+Test projects:
+
+ - https://scratch.mit.edu/projects/12785898/
 
 # WebGL Renderer (Alpha)
 

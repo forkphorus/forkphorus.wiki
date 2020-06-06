@@ -14,7 +14,19 @@ The server has the following restrictions:
 
 Test projects:
 
- - https://scratch.mit.edu/projects/12785898/
+ - https://forkphorus.github.io/?cloud=ws#12785898
+
+<!--
+## Local Storage mode
+
+https://forkphorus.github.io/?cloud=ws
+
+This stores cloud variables in your browser's storage so that you can come back later (even restart your browser) and keep your cloud variables.
+
+Test projects:
+
+ - https://forkphorus.github.io/?cloud=localStorage#402080736
+-->
 
 # WebGL Renderer (Alpha)
 

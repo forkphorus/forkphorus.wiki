@@ -1,4 +1,18 @@
-# WebGL Renderer
+# Cloud Variables (Beta)
+
+https://forkphorus.github.io/?cloud=ws
+
+Enables support for Cloud Variables. Cloud variables will be synced to other users that are playing the same project and also have this feature enabled.
+
+Note that all "Rooms" created by this are short lived and all variables are removed very shortly (as low as 30 seconds) after being empty.
+
+The server has the following restrictions:
+
+ - you **can** have multiple connections from the same computer
+ - variable changes can be synced up to 15 times per second
+ - variables can be set to values up to 1024 characters long (numbers only)
+
+# WebGL Renderer (Alpha)
 
 https://forkphorus.github.io/?webgl
 
@@ -15,17 +29,3 @@ Known to break lots of things:
  - fullscreen might not work
  - combinations of ghost, color, brightness work poorly
  - lots of other various issues
-
-# Cloud Variables
-
-https://forkphorus.github.io/?cloud=ws
-
-Enables support for Cloud Variables. Cloud variables will be synced to other users that are playing the same project and also have this feature enabled.
-
-Note that all "Rooms" created by this are short lived and all variables are removed very shortly (as low as 30 seconds) after being empty.
-
-The server has the following restrictions:
-
- - you **can** have multiple connections from the same computer
- - variable changes can be synced up to 15 times per second
- - variables can be set to values up to 1024 characters long (numbers only)

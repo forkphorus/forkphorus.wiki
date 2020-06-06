@@ -13,6 +13,7 @@ Known to break lots of things:
  - might work poorly on mobile devices
  - might not properly scale on "Retina" or "High DPI" screens
  - fullscreen might not work
+ - combinations of ghost, color, brightness work poorly
  - lots of other various issues
 
 # Cloud Variables

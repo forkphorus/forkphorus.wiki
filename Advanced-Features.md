@@ -10,7 +10,7 @@ The server has the following restrictions:
 
  - you **can** have multiple connections from the same computer
  - variable changes can be sent to the server up to 15 times per second
- - variables can be set to values up to 1024 characters long (numbers only)
+ - variables can be set to numbers up to at least 1024 characters long (real limit might be higher but try not to overly rely on values >1024 character long)
 
 Test projects:
 

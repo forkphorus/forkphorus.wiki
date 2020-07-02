@@ -17,6 +17,7 @@ Test projects:
 
  - https://forkphorus.github.io/?cloud=ws#12785898
 
+<!--
 ## Local Storage mode
 
 This stores cloud variables in your browser's storage so that you can come back later (even restart your browser) and keep your cloud variables.
@@ -24,6 +25,7 @@ This stores cloud variables in your browser's storage so that you can come back 
 Test projects:
 
  - https://forkphorus.github.io/?cloud=localStorage#402080736
+-->
 
 # WebGL Renderer (Alpha)
 

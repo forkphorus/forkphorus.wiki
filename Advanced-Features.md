@@ -4,7 +4,7 @@ https://forkphorus.github.io/?cloud=ws
 
 Enables support for Cloud Variables. Cloud variables will be synced to other users that are playing the same project and also have this feature enabled.
 
-Note that all "Rooms" created by this are short lived and all variables are removed very shortly (as low as 30 seconds) after being empty.
+Note that all "Rooms" created by this are short lived and all variables are removed once they have been empty for a while (~10 minutes).
 
 The server has the following restrictions:
 

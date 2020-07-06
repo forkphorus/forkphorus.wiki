@@ -46,3 +46,5 @@ Known to break lots of things:
  - fullscreen might not work
  - combinations of ghost, color, brightness work poorly
  - lots of other various issues
+
+Only benefits a few projects that are a) relatively simple and b) are bottlenecked by rendering.

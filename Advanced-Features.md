@@ -10,7 +10,7 @@ The server has the following restrictions:
 
  - you **can** have multiple connections from the same computer
  - variable changes are sent to the server up to 15 times per second
- - variables can be set to numbers up to at least 1024 characters long
+ - variables can be set to numbers that are very long, much longer than what Scratch 3 currently allows
  - usernames have some strict filters to avoid potential incompatibilities and keep users safe
 
 Test projects:

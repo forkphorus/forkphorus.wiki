@@ -48,3 +48,7 @@ Known to break lots of things:
  - lots of other various issues
 
 Only benefits a few projects that are a) relatively simple and b) are bottlenecked by rendering.
+
+# Legacy Mode (available soon)
+
+This forces the Scratch 2 versions of projects to be loaded instead of the Scratch 3 version. This is only useful for a handful of projects that were broken by the Scratch 2 to Scratch 3 transition. Projects created in Scratch 3 cannot be played with this enabled.

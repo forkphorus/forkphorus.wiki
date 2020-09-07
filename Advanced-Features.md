@@ -1,8 +1,10 @@
 # Cloud Variables
 
-**Cloud variables are now enabled by default.** They will be synced to other forkphorus users that are playing the same project.
+**Cloud variables are now enabled by default,** so the option was removed. They will be synced to other forkphorus users that are playing the same project.
 
 Note that all "Rooms" created by this are short lived and all variables are removed once they have been empty for a while (~10 minutes).
+
+If you wish to disable cloud variable support, use: https://forkphorus.github.io/?cloud=off
 
 <!--
 ## Local Storage mode

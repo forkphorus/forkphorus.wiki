@@ -18,7 +18,7 @@ Test projects:
 
 https://forkphorus.github.io/?webgl
 
-Enables a new renderer that uses your GPU to greatly accelerate rendering and enable graphic effects such as pixel, mosaic, fisheye, color, that were not possible or worked poorly with the old renderer.
+Enables a new renderer that uses your GPU to greatly accelerate rendering and enable graphic effects such as pixel, mosaic, fisheye, whirl, and color that were not possible or worked poorly with the old renderer.
 
 Current limitations:
 

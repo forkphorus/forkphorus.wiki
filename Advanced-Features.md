@@ -14,24 +14,11 @@ Test projects:
  - https://forkphorus.github.io/?cloud=localStorage#402080736
 -->
 
-# WebGL Renderer (Alpha)
+# WebGL Renderer
 
 https://forkphorus.github.io/?webgl
 
 Enables a new renderer that uses your GPU to greatly accelerate rendering and enable graphic effects such as pixel, mosaic, fisheye, color, that were not possible or worked poorly with the old renderer.
-
-Known to break lots of things:
-
- - many pen projects
- - most of the "touching" blocks
- - SVG scaling
- - might work poorly on mobile devices
- - might not properly scale on "Retina" or "High DPI" screens
- - fullscreen might not work
- - combinations of ghost, color, brightness work poorly
- - lots of other various issues
-
-Only benefits a few projects that are a) relatively simple and b) are bottlenecked by rendering.
 
 # Legacy Mode
 

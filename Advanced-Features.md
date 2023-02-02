@@ -20,6 +20,12 @@ https://forkphorus.github.io/?webgl
 
 Enables a new renderer that uses your GPU to greatly accelerate rendering and enable graphic effects such as pixel, mosaic, fisheye, color, that were not possible or worked poorly with the old renderer.
 
+Current limitations:
+
+ - Projects that use 1 pixel pen dots may not work properly
+ - Some collision blocks may not work properly in some projects
+ - The "Image smoothing" option does not work
+
 # Legacy Mode
 
 https://forkphorus.github.io/?phost=legacy
